@@ -1,0 +1,7 @@
+Scrape the landing page of kleinisd.net. Here is the text of the domain's robots.txt and terms of use.
+
+--- robots.txt ---
+User-agent: *
+Allow: /
+
+--- Terms of Use ---

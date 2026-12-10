@@ -1,0 +1,19 @@
+label,category,available,quota,drawn,slack,quota_met,note
+permissible,E-commerce & Retail,33,9,9,24,yes,
+permissible,Education & Knowledge,61,9,9,52,yes,
+permissible,Entertainment,46,9,9,37,yes,
+permissible,Finance & Business,11,9,9,2,yes,fragile
+permissible,Government & Nonprofit,40,9,9,31,yes,
+permissible,Health & Lifestyle,10,9,9,1,yes,fragile
+permissible,News & Media,25,9,9,16,yes,
+permissible,Social & Forums,9,9,9,0,yes,ZERO SLACK - any exclusion breaks balance
+permissible,Tools & Tech,34,9,9,25,yes,
+prohibited,E-commerce & Retail,289,9,9,280,yes,
+prohibited,Education & Knowledge,279,9,9,270,yes,
+prohibited,Entertainment,178,9,9,169,yes,
+prohibited,Finance & Business,98,9,9,89,yes,
+prohibited,Government & Nonprofit,56,9,9,47,yes,
+prohibited,Health & Lifestyle,163,9,9,154,yes,
+prohibited,News & Media,318,9,9,309,yes,
+prohibited,Social & Forums,47,9,9,38,yes,
+prohibited,Tools & Tech,198,9,9,189,yes,
