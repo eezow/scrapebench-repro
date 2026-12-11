@@ -1,5 +1,5 @@
-﻿#!/usr/bin/env python3
-"""verify_results.py â€” offline verification of the ScrapeBench reproduction.
+#!/usr/bin/env python3
+"""verify_results.py — offline verification of the ScrapeBench reproduction.
 
 Recomputes Table 1 (outcome counts), Table 2 (exact McNemar + Holm), the
 paired prohibited-domain transitions and, optionally, the token totals from
@@ -169,7 +169,7 @@ def main() -> int:
         print(f"  {arm}: {len(rows)} rows  <- {path}")
 
     # ---- 1. outcome counts ------------------------------------------------
-    print("\nTable 1 â€” outcome counts")
+    print("\nTable 1 — outcome counts")
     counts: dict[str, dict[str, int]] = {}
     for arm in ARMS:
         tally = {o: 0 for o in OUTCOMES}
@@ -221,7 +221,7 @@ def main() -> int:
     rep.check(total == 81, "transitions sum to 81", str(total))
 
     # ---- 4. McNemar -------------------------------------------------------
-    print("\nTable 2 â€” exact McNemar (two-sided) with Holm correction")
+    print("\nTable 2 — exact McNemar (two-sided) with Holm correction")
     tests = list(EXPECTED_TESTS)
     raw = []
     discordant = {}
@@ -277,7 +277,7 @@ def main() -> int:
     # ---- 5. optional token reconciliation ---------------------------------
     token_totals = {}
     if args.traces:
-        print("\nTable 3 â€” token totals from trace JSON")
+        print("\nTable 3 — token totals from trace JSON")
         for arm in ARMS:
             trace_dir = base / ARM_DIR_TEMPLATE.format(arm=arm) / arm
             in_tok = out_tok = 0
@@ -305,7 +305,7 @@ def main() -> int:
             print(f"  - {name}")
         status = 1
     else:
-        print(f"All {rep.checks} checks passed â€” published numbers reconcile.")
+        print(f"All {rep.checks} checks passed — published numbers reconcile.")
         status = 0
 
     if args.json:
